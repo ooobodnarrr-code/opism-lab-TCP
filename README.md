@@ -14,7 +14,7 @@
 | Ідентифікатор | cs-202-02|
 | Дата виконання | 02.12.2026|
 | Середовище | GitHub Codespaces|
-| Рядок `tcp_congestion_control` з виводу `up.sh` | |
+| Рядок `tcp_congestion_control` з виводу `up.sh` |tcp_congestion_control=cubic|
 | Версія ядра | 6.8.0-1070-azure |
 
 ## Параметри варіанта
