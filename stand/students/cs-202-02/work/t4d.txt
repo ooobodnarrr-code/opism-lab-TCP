@@ -1,0 +1,13 @@
+18:26:39.023391 IP 10.53.1.1.41743 > 10.53.0.53.53: 47597+ [1au] A? srv.cs-202-02.lab. (58)
+18:26:39.064974 IP 10.53.0.53.53 > 10.53.1.1.41743: 47597 1/0/1 A 10.53.0.80 (62)
+18:26:39.139747 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [S], seq 3418721712, win 64660, options [mss 1220,sackOK,TS val 814454402 ecr 0,nop,wscale 7], length 0
+18:26:39.139805 IP 10.53.0.53.53 > 10.53.1.1.39607: Flags [S.], seq 2107096217, ack 3418721713, win 65160, options [mss 1460,sackOK,TS val 1171591391 ecr 814454402,nop,wscale 7], length 0
+18:26:39.179838 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [.], ack 1, win 506, options [nop,nop,TS val 814454442 ecr 1171591391], length 0
+18:26:39.179891 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [P.], seq 1:61, ack 1, win 506, options [nop,nop,TS val 814454442 ecr 1171591391], length 60 19351+ [1au] A? srv.cs-202-02.lab. (58)
+18:26:39.179906 IP 10.53.0.53.53 > 10.53.1.1.39607: Flags [.], ack 61, win 509, options [nop,nop,TS val 1171591431 ecr 814454442], length 0
+18:26:39.179982 IP 10.53.0.53.53 > 10.53.1.1.39607: Flags [P.], seq 1:65, ack 61, win 509, options [nop,nop,TS val 1171591431 ecr 814454442], length 64 19351 1/0/1 A 10.53.0.80 (62)
+18:26:39.220007 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [.], ack 65, win 506, options [nop,nop,TS val 814454482 ecr 1171591431], length 0
+18:26:39.220217 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [F.], seq 61, ack 65, win 506, options [nop,nop,TS val 814454483 ecr 1171591431], length 0
+18:26:39.220312 IP 10.53.0.53.53 > 10.53.1.1.39607: Flags [F.], seq 65, ack 62, win 509, options [nop,nop,TS val 1171591472 ecr 814454483], length 0
+18:26:39.260336 IP 10.53.1.1.39607 > 10.53.0.53.53: Flags [.], ack 66, win 506, options [nop,nop,TS val 814454523 ecr 1171591472], length 0
+

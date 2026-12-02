@@ -1,0 +1,11 @@
+ 00:00:00.000000 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [S], seq 2589464569, win 64240, options [mss 1460,sackOK,TS val 2158147643 ecr 0,nop,wscale 7], length 0
+ 00:00:00.000065 IP 10.53.0.80.80 > 10.53.1.1.50280: Flags [S.], seq 3183265634, ack 2589464570, win 65160, options [mss 1460,sackOK,TS val 505531572 ecr 2158147643,nop,wscale 7], length 0
+ 00:00:00.040207 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [.], ack 3183265635, win 502, options [nop,nop,TS val 2158147683 ecr 505531572], length 0
+ 00:00:00.000008 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [P.], seq 2589464570:2589464652, ack 3183265635, win 502, options [nop,nop,TS val 2158147683 ecr 505531572], length 82: HTTP: GET /small.txt HTTP/1.1
+ 00:00:00.000074 IP 10.53.0.80.80 > 10.53.1.1.50280: Flags [.], ack 2589464652, win 509, options [nop,nop,TS val 505531612 ecr 2158147683], length 0
+ 00:00:00.000145 IP 10.53.0.80.80 > 10.53.1.1.50280: Flags [P.], seq 3183265635:3183265899, ack 2589464652, win 509, options [nop,nop,TS val 505531612 ecr 2158147683], length 264: HTTP: HTTP/1.1 200 OK
+ 00:00:00.040031 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [.], ack 3183265899, win 501, options [nop,nop,TS val 2158147723 ecr 505531612], length 0
+ 00:00:00.000227 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [F.], seq 2589464652, ack 3183265899, win 501, options [nop,nop,TS val 2158147723 ecr 505531612], length 0
+ 00:00:00.000044 IP 10.53.0.80.80 > 10.53.1.1.50280: Flags [F.], seq 3183265899, ack 2589464653, win 509, options [nop,nop,TS val 505531652 ecr 2158147723], length 0
+ 00:00:00.040018 IP 10.53.1.1.50280 > 10.53.0.80.80: Flags [.], ack 3183265900, win 501, options [nop,nop,TS val 2158147763 ecr 505531652], length 0
+
